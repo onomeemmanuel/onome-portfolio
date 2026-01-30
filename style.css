@@ -1,0 +1,85 @@
+
+/*Global page styless*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #fff;
+    /*Background color+ image*/
+    background-color: #1141b1;/*deep navy*/
+    background-image: url(https://images.unsplash.com/photo-1557683316-973673baf926?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color:#f9fafb;/*defult text color*/
+}
+
+header {
+    background: rgba(21, 21, 21, 0.965);
+    color: #f4ebeb;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: none;
+    color: #1a1919;
+}
+
+nav ul.show {
+    display: block;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+
+#profile {
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+#profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 60%;
+    border: 7px solid #333;
+}
+
+
+.project {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+/*Headings and accent colours*/
+h1,h2,h3 {
+    color: #38bdf8; /* navy blue */
+}
+
+
+
+section a {
+    color: #25d366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
